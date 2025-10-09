@@ -16,6 +16,11 @@
 // It may include the identities of the parties who are deriving and/or using
 // the derived keying material and, optionally, a nonce known by the parties who
 // derive the keys. Use the string "KDF" for optionalCustomizationString.
+//
+// # Disclaimer
+//
+// This package has not been reviewed by security experts. Consider using
+// crypto/hmac instead.
 package kmac
 
 import (
