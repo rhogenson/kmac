@@ -1,3 +1,3 @@
-module github.com/rhogenson/kmac
+module roseh.moe/pkg/kmac
 
 go 1.25.0
